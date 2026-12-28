@@ -18,6 +18,8 @@ npm run dev
 ## What's Included
 
 - `@qodalis/vue-cli` — Vue 3 wrapper (Cli, CliPanel, CliConfigProvider)
+- `@qodalis/cli-preset-standard` — the usual commands (`nano`, `htop`, `json`, `cal`, ...); the engine itself ships only the shell
+- `@qodalis/cli-panel` — the collapsible panel (peer dependency of the wrapper)
 - `@qodalis/cli-guid` — GUID generator plugin
 - `@qodalis/cli-files` — File browser plugin
 - `@qodalis/cli-users` — User management plugin
