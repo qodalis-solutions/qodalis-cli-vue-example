@@ -3,9 +3,12 @@ import { Cli, CliConfigProvider, CliPanel } from '@qodalis/vue-cli';
 import { guidModule } from '@qodalis/cli-guid';
 import { filesModule } from '@qodalis/cli-files';
 import { usersModule } from '@qodalis/cli-users';
+import '@qodalis/cli-panel/assets/cli-panel.css';
+import { standardPreset } from '@qodalis/cli-preset-standard';
 import type { CliOptions, ICliModule } from '@qodalis/cli-core';
 
 const modules: ICliModule[] = [
+    ...standardPreset,
     guidModule,
     filesModule,
     usersModule,
