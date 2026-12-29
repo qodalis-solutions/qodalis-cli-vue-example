@@ -9,14 +9,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@qodalis/cli": "^3.0.0",
-    "@qodalis/cli-core": "^3.0.0",
-    "@qodalis/cli-files": "^3.0.0",
-    "@qodalis/cli-guid": "^3.0.0",
-    "@qodalis/cli-panel": "^3.0.0",
-    "@qodalis/cli-preset-standard": "^3.0.0",
-    "@qodalis/cli-users": "^3.0.0",
-    "@qodalis/vue-cli": "^3.0.0",
+    "@qodalis/cli": "^3.1.0",
+    "@qodalis/cli-core": "^3.1.0",
+    "@qodalis/cli-files": "^3.1.0",
+    "@qodalis/cli-guid": "^3.1.0",
+    "@qodalis/cli-panel": "^3.1.0",
+    "@qodalis/cli-preset-standard": "^3.1.0",
+    "@qodalis/cli-users": "^3.1.0",
+    "@qodalis/vue-cli": "^3.1.0",
     "vue": "^3.5.0"
   },
   "devDependencies": {
